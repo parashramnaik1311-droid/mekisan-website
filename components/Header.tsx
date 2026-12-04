@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, Sprout, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown } from "lucide-react";
 import { BUSINESS_INFO, POLICY_LINKS } from "@/lib/data";
 
 const PRIMARY_NAV = [
@@ -28,8 +29,15 @@ export default function Header() {
           href="/"
           className="flex items-center gap-2.5 text-slate-900 transition-opacity hover:opacity-90"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#15803D] text-white shadow-sm">
-            <Sprout className="h-5 w-5" />
+          <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-slate-200/80 bg-[#f3f4f6] shadow-xs">
+            <Image
+              src="/logo.jpg"
+              alt={`${BUSINESS_INFO.brandName} logo`}
+              width={40}
+              height={40}
+              className="h-full w-full object-cover"
+              priority
+            />
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-base font-bold tracking-tight text-slate-900">

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Mail, MapPin, ShieldCheck, Sprout, Clock } from "lucide-react";
+import Image from "next/image";
+import { Mail, MapPin, ShieldCheck, Clock } from "lucide-react";
 import { BUSINESS_INFO, POLICY_LINKS } from "@/lib/data";
 
 export default function Footer() {
@@ -10,8 +11,14 @@ export default function Footer() {
           {/* Brand & Legal Entity */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#15803D] text-white shadow-sm">
-                <Sprout className="h-5 w-5" />
+              <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-slate-200/80 bg-[#f3f4f6] shadow-xs">
+                <Image
+                  src="/logo.jpg"
+                  alt={`${BUSINESS_INFO.brandName} logo`}
+                  width={40}
+                  height={40}
+                  className="h-full w-full object-cover"
+                />
               </span>
               <div>
                 <h2 className="text-base font-bold text-slate-900">
