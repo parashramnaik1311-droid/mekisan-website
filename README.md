@@ -25,11 +25,15 @@ npm install
 npm run dev
 ```
 
-## Optional Supabase Configuration
+## Razorpay Live Payments & Supabase Configuration
 Copy `.env.example` to `.env.local` and set:
 ```env
 NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+
+RAZORPAY_KEY_ID=rzp_live_your_key_id
+RAZORPAY_KEY_SECRET=your_razorpay_key_secret
+NEXT_PUBLIC_RAZORPAY_KEY_ID=rzp_live_your_key_id
 ```
 
-If environment variables are omitted, the catalog and contact form fall back gracefully to static data and instant confirmation.
+Set `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, and `NEXT_PUBLIC_RAZORPAY_KEY_ID` in Vercel Project Settings → Environment Variables for live Net Banking, UPI, and Card payments via `/api/razorpay/create-order` and `/api/razorpay/verify-payment`. Never commit `.env.local` or secret keys to GitHub.

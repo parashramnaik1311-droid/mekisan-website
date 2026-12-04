@@ -43,7 +43,7 @@ const ECOSYSTEM_APPS = [
     name: "Me-Kisan Buyer",
     audience: "For Farmers & Households",
     description:
-      "Browse hyperlocal Krushi Seva Kendras, compare transparent INR pricing, pay via UPI/Cards, and track live MK Delivery orders.",
+      "Browse hyperlocal Krushi Seva Kendras, compare transparent INR pricing, pay via Net Banking, UPI, or Cards, and track live MK Delivery orders.",
     badge: "Android & Web",
   },
   {
@@ -167,7 +167,7 @@ export default function HomePage() {
                       Accepted Payments
                     </span>
                     <span className="text-sm font-bold text-slate-900">
-                      UPI / Cards / QR
+                      Net Banking / UPI / Cards / QR
                     </span>
                   </div>
                   <div className="flex items-center justify-between rounded-2xl bg-green-50/80 px-4 py-3">
@@ -254,8 +254,9 @@ export default function HomePage() {
               </h2>
               <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
                 Click <strong className="text-slate-900">Order Now</strong> on
-                any item to preview the complete INR checkout flow including
-                MK Delivery fee (₹30) and Razorpay payment options.
+                any item to pay securely in INR via Razorpay Live (Net Banking,
+                UPI, Credit/Debit Cards) or UPI QR on Delivery, with ₹30 MK
+                Delivery fee.
               </p>
             </div>
             <Link
