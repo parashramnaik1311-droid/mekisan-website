@@ -15,6 +15,12 @@ export default function RefundPolicyPage() {
       title="Refund & Cancellation Policy"
       subtitle="Transparent cancellation, replacement, and refund rules for agricultural inputs and fresh produce orders placed on Me-Kisan OS."
     >
+      <section className="rounded-2xl border border-green-200 bg-green-50/70 p-4 text-sm font-medium text-slate-800">
+        Orders can be cancelled before dispatch for a full refund. Approved
+        refunds are credited back to the original payment method within 5 to 7
+        business days.
+      </section>
+
       <section className="grid gap-4 sm:grid-cols-3">
         <div className="rounded-2xl border border-green-200 bg-green-50/70 p-4">
           <p className="text-xs font-bold uppercase tracking-wider text-[#15803D]">

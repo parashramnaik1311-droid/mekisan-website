@@ -17,7 +17,7 @@ export const BUSINESS_INFO = {
   supportEmail: "ajitnaik595@gmail.com",
   supportHours: "Mon–Sat, 9:00 AM – 7:00 PM IST",
   locationsSummary:
-    "Madgaon (Margao), Goa & Kolhapur / Gadhinglaj, Maharashtra, India",
+    "Madgaon (Margao), Goa & Gadhinglaj, Dist. Kolhapur, Maharashtra, India",
   addresses: [
     {
       region: "Goa Operations Hub",

@@ -20,13 +20,13 @@ export default function TermsPage() {
           1. Acceptance of Terms
         </h2>
         <p className="mt-2">
+          <strong>{BUSINESS_INFO.brandName} is owned and operated by {BUSINESS_INFO.legalEntity}.</strong>{" "}
           These Terms &amp; Conditions constitute a binding agreement between
           you (&ldquo;User&rdquo;, &ldquo;Buyer&rdquo;, or &ldquo;Seller&rdquo;)
-          and <strong>{BUSINESS_INFO.brandName}</strong>, a sole proprietorship
-          owned and operated by <strong>{BUSINESS_INFO.legalEntity}</strong>,
-          operating in Madgaon (Margao), Goa and Kolhapur / Gadhinglaj,
-          Maharashtra, India. By browsing our website, placing an order, or using
-          our mobile apps, you agree to these Terms.
+          and {BUSINESS_INFO.brandName}, operating in Madgaon (Margao), Goa and
+          Gadhinglaj, Dist. Kolhapur, Maharashtra, India. By browsing our
+          website, placing an order, or using our mobile apps, you agree to
+          these Terms.
         </p>
       </section>
 

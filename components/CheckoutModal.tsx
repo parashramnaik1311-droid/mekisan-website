@@ -226,7 +226,7 @@ export default function CheckoutModal({ product, onClose }: CheckoutModalProps) 
                   required
                   value={buyerName}
                   onChange={(e) => setBuyerName(e.target.value)}
-                  placeholder="Ramesh Desai"
+                  placeholder="Enter buyer full name"
                   className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#15803D] focus:ring-2 focus:ring-green-100"
                 />
               </div>
@@ -243,7 +243,7 @@ export default function CheckoutModal({ product, onClose }: CheckoutModalProps) 
                   required
                   value={buyerPhone}
                   onChange={(e) => setBuyerPhone(e.target.value)}
-                  placeholder="+91 98XXXXXXXX"
+                  placeholder="Enter 10-digit mobile number"
                   className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#15803D] focus:ring-2 focus:ring-green-100"
                 />
               </div>

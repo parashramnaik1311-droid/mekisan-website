@@ -16,6 +16,13 @@ export default function ShippingPolicyPage() {
       title="Shipping & Delivery Policy"
       subtitle="Same-day hyperlocal agricultural fulfilment via MK Delivery and regional dispatch timelines across Goa and Maharashtra."
     >
+      <section className="rounded-2xl border border-green-200 bg-green-50/70 p-4 text-sm font-medium text-slate-800">
+        Hyperlocal orders via MK Delivery are delivered on the same day within
+        2 to 6 hours of confirmation (orders after 6:00 PM delivered next
+        morning). Regional/outstation orders are delivered within 2 to 5
+        business days.
+      </section>
+
       <section className="grid gap-4 sm:grid-cols-3">
         <div className="rounded-2xl border border-green-200 bg-green-50/70 p-4">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#15803D]">

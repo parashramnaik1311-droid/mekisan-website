@@ -30,6 +30,9 @@ export default function Footer() {
               </div>
             </div>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-600">
+              <strong className="font-semibold text-slate-900">
+                Me-Kisan OS is owned and operated by Prasharam Shivappa Naik.
+              </strong>{" "}
               Hyperlocal B2C &amp; B2B Agricultural E-Commerce &amp; Marketplace
               connecting farmers and buyers with verified local agri-input
               stores and farm sellers via Me-Kisan Buyer, Me-Kisan Seller, and

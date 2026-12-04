@@ -122,7 +122,7 @@ export default function ContactForm() {
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91 98XXXXXXXX"
+            placeholder="Enter 10-digit mobile number"
             className="mt-1.5 w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-[#15803D] focus:ring-2 focus:ring-green-100"
           />
         </div>
@@ -142,7 +142,7 @@ export default function ContactForm() {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="you@example.com"
+            placeholder="Enter your email address"
             className="mt-1.5 w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-[#15803D] focus:ring-2 focus:ring-green-100"
           />
         </div>
