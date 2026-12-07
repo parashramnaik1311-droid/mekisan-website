@@ -47,9 +47,25 @@ export default function Footer() {
           {/* Required Pages */}
           <div>
             <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-900">
-              Company &amp; Policies
+              Products, Services &amp; Policies
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link
+                  href="/#our-products"
+                  className="font-medium text-slate-700 transition-colors hover:text-[#15803D]"
+                >
+                  Our Products
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/#our-services"
+                  className="font-medium text-slate-700 transition-colors hover:text-[#15803D]"
+                >
+                  Our Services
+                </Link>
+              </li>
               {POLICY_LINKS.map((link) => (
                 <li key={link.href}>
                   <Link
